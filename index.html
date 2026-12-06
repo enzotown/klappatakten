@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="sv">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+<meta name="skolappar:kotten" content="top-left">
+<meta name="skolappar:version" content="1">
+<meta name="skolappar:updated" content="2026-12-06">
+<title>Klappa takten — lyssna på Kotten och klappa tillbaka</title>
+<meta name="description" content="Klappa takten: Kotten klappar en takt, barnet klappar tillbaka på trumman. Takten blir längre för varje gång. Svensk lek för barn 4–7 år, svensk röst, ingen förlust.">
+<meta property="og:title" content="Klappa takten">
+<meta property="og:description" content="Lyssna på Kottens takt och klappa tillbaka på trumman. För barn 4–7 år.">
+<meta property="og:image" content="https://klappatakten.shipholm.dev/delningsbild.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#8fd06e">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon-180.png">
+<link rel="apple-touch-icon" href="icon-180.png">
+<style>
+  html, body {
+    margin: 0; padding: 0; height: 100%; overflow: hidden;
+    background: #fdf3dd; font-family: ui-rounded, "Trebuchet MS", system-ui, sans-serif;
+    -webkit-tap-highlight-color: transparent; -webkit-user-select: none; user-select: none;
+    overscroll-behavior: none;
+  }
+  #c { display: block; width: 100vw; height: 100vh; touch-action: none; }
+  .lgr22 {
+    position: fixed; right: 8px; bottom: 3px; opacity: .40;
+    font-size: 12px; color: #fff8ec; text-decoration: none;
+    background: rgb(40 44 50 / 55%); border-radius: 8px; padding: 2px 6px; z-index: 3;
+  }
+  .vuxen {
+    position: fixed; right: 8px; bottom: 26px; z-index: 4; max-width: min(340px, 72vw);
+    font-size: 12px; line-height: 1.45; color: #fff8ec;
+    background: rgb(40 44 50 / 62%); border-radius: 10px; padding: 3px 8px;
+  }
+  .vuxen summary { cursor: pointer; opacity: .72; }
+  .vuxen p { margin: 6px 0 0; }
+  .vuxen a { color: #fff8ec; }
+</style>
+</head>
+<body>
+<canvas id="c"></canvas>
+<a class="lgr22" href="larare.html" aria-label="Lärarsida">Lgr22</a>
+<details class="vuxen">
+  <summary>För dig som är vuxen</summary>
+  <p><b>Klappa takten</b> är ekoklappning — en lek som finns i många länder och som barn lekt
+  länge, till exempel <i>Klappa Ampe</i> från Ghana. Kotten klappar en takt, barnet klappar
+  tillbaka på trumman. Takten ryms i fyra till sju slag och blir ett slag längre för varje
+  gång. Det finns ingen tidspress och inget straff: klappar barnet fel, säger Kotten »Nästan!«,
+  klappar takten en gång till och gör den lite långsammare. Efter två försök ligger slagmarkeringarna
+  kvar medan barnet klappar, så att det alltid går att lyckas. Trumman går att slå på var som helst.</p>
+  <p><b>Det här tränas:</b> att hålla kvar en ljudsekvens i minnet och göra om den i samma
+  ordning — auditivt sekvensminne, samma förmåga som ligger bakom att höra skillnad på
+  stavelser i ord. Dessutom puls, rytm och att vänta på sin tur. Koppling till Lgr22:
+  musik, centralt innehåll om att spela och sjunga samt puls och rytm; svenska, fonologisk
+  medvetenhet (årskurs 1–3).</p>
+  <p><b>Rösten</b> är inspelade repliker (ingen talsyntes), <b>ljudet</b> kan stängas med enhetens
+  volym och appen fungerar offline efter första besöket. <b>Källor:</b> Opie &amp; Opie,
+  <i>Children's Games in Street and Playground</i> (1969); A. Tierney m.fl., »The ability to
+  tap in time is related to reading ability« (2013); Northwestern University, »Echo clapping«
+  som språkförberedande rytmlek; Svenska Wikipedia »Klapplek« och »Klappa Ampe«.
+  <b>Grafik och kod:</b> ritad för Skolappar, Kotten är Skolappars figur.
+  <b>Innehållet</b> (repliker, beröm och lärarsidans text) är skrivet av en AI när spelet
+  byggdes; inget skickas till AI när barnet spelar, inget barns data lämnar enheten och
+  barnet kan inte få ett oväntat svar. <b>Version 1 · uppdaterad 2026-12-06.</b>
+  Lärarsida: <a href="larare.html">larare.html</a>.</p>
+</details>
+<script src="kotten.js"></script>
+<script src="sma-ljud.js"></script>
+<script src="ljud/lines.js"></script>
+<script src="ljud/rosten.js"></script>
+<script src="app.js"></script>
+<script>
+  if ('serviceWorker' in navigator && location.protocol === 'https:') {
+    window.addEventListener('load', function () { navigator.serviceWorker.register('sw.js').catch(function () {}); });
+  }
+</script>
+</body>
+</html>

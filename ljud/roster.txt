@@ -1,0 +1,12 @@
+# Klappa takten — repliker, en per rad. Ordningen ger id: klappatakten-01, -02 ...
+Klappa takten!
+Lyssna på Kotten!
+Lyssna en gång till.
+Nu klappar du!
+Klappa på trumman!
+Lyssna först.
+Rätt! Precis så.
+Nästan! Lyssna en gång till.
+Nu blir den längre!
+Fest! Du klarade alla!
+Nu klappar vi igen!

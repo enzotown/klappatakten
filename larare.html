@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="sv">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lärarsida — Klappa takten</title>
+<style>
+  :root { --lud: #fffdf6; --bla: #2f6b7a; --gron: #3f8a5c; --text: #2c2a26; }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; padding: 24px 18px 60px; background: #fbf3e2; color: var(--text);
+    font: 17px/1.6 ui-rounded, "Trebuchet MS", system-ui, sans-serif;
+  }
+  main { max-width: 720px; margin: 0 auto; background: var(--lud); border-radius: 18px; padding: 26px 24px 30px;
+         box-shadow: 0 8px 26px rgb(60 80 40 / 12%); }
+  h1 { font-size: 30px; margin: 0 0 4px; color: #6a4a26; }
+  .under { color: #7b7364; margin: 0 0 22px; font-size: 15px; }
+  h2 { font-size: 20px; margin: 26px 0 8px; color: var(--bla); }
+  ul { padding-left: 22px; }
+  li { margin: 4px 0; }
+  a { color: var(--gron); }
+  .ruta { background: #faf5e6; border-radius: 12px; padding: 12px 16px; margin: 14px 0; }
+  .tillbaka { display: inline-block; margin-top: 26px; background: var(--gron); color: #fff;
+              text-decoration: none; padding: 12px 20px; border-radius: 999px; font-weight: 700; }
+  .liten { font-size: 14px; color: #7b7364; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Klappa takten</h1>
+  <p class="under">Lärarsida · ekoklappning för barn 4–7 år · version 1, 2026-12-06</p>
+
+  <h2>Så spelar man</h2>
+  <ul>
+    <li>Kotten klappar en takt. Slagen syns som gula prickar i raden ovanför trumman.</li>
+    <li>Sedan är det barnets tur: <b>klappa på trumman</b> i samma ordning. Hela trumman är en enda
+        stor tryckyta.</li>
+    <li>Takten blir ett slag längre för varje klarad gång — fem gånger, sedan fest.</li>
+    <li>Högtalarknappen uppe till höger spelar takten igen, hur många gånger som helst.</li>
+  </ul>
+  <div class="ruta">Det finns inget game over, ingen klocka och inga minuspoäng. Klappar barnet fel
+  säger Kotten »Nästan!«, klappar takten igen och gör den lite långsammare. Efter två försök ligger
+  slagmarkeringarna kvar medan barnet klappar, så att det alltid går att lyckas.</div>
+
+  <h2>Det här tränas</h2>
+  <ul>
+    <li><b>Auditivt sekvensminne:</b> att hålla kvar en följd av ljud i minnet och göra om den i samma
+        ordning — samma förmåga som används när man hör skillnad på stavelser i ett ord.</li>
+    <li><b>Puls och rytm:</b> att känna en jämn takt och sätta sitt slag på den.</li>
+    <li><b>Att vänta på sin tur:</b> lyssna färdigt innan man själv klappar.</li>
+    <li><b>Fonologisk medvetenhet:</b> takten är fyra till sju slag — ungefär som stavelserna i ett ord,
+        och samma klappande används ofta när man delar ord i stavelser.</li>
+  </ul>
+
+  <h2>Koppling till Lgr22</h2>
+  <ul>
+    <li>Musik, årskurs 1–3, centralt innehåll om att <i>spela och sjunga</i> och om puls, rytm och
+        rörelse till musik.</li>
+    <li>Svenska, årskurs 1–3, <i>fonologisk medvetenhet</i>: att lyssna efter ljud och stavelser i ord.
+        Klappleken är en vanlig ingång till det.</li>
+    <li>Tradition: ekoklappning finns i många länder, t.ex. <i>Klappa Ampe</i> från Ghana. Leken kan
+        användas i samtal om hur barn lekt på olika håll i världen.</li>
+  </ul>
+
+  <h2>Om leken</h2>
+  <p>Att härma en takt är en av de äldsta lekarna det finns: en ledare klappar, de andra klappar efter.
+  I Ghana leks <i>Klappa Ampe</i> med en ramsa och flera deltagare, och i Sverige finns klapplekar med
+  handklapp och ramsor. Forskning om rytm pekar på att förmågan att klappa i takt hänger samman med
+  läsutveckling, och ekoklappning används i språkförberedande arbete just för sekvensminnet.</p>
+  <p class="liten">I appen är det Kotten som klappar och barnet som svarar, en i taget. Vill ni leka
+  två barn: låt dem turas om att vara Kotten — den ena klappar en takt, den andra svarar, och så byter
+  ni. Det brukar vara svårare (och roligare) än det låter.</p>
+
+  <h2>Tillgänglighet och teknik</h2>
+  <ul>
+    <li>Fungerar med finger och mus; trumman är en enda stor träffyta, knapparna är minst 44 px.</li>
+    <li>All text finns också som <b>inspelad röst</b> — ingen talsyntes används, inga repliker kräver
+        läsning. Ljudet styrs med enhetens volym.</li>
+    <li>Barnet behöver inte kunna läsa eller räkna; takten visas som prickar, inte som siffror.</li>
+    <li>Fungerar offline efter första besöket (service worker). Ingen inloggning, inga annonser,
+        ingen spårning, inget sparas om barnet.</li>
+    <li>Testad i landskap och porträtt på iPad-storlek samt i mindre fönster.</li>
+  </ul>
+
+  <h2>AI-deklaration</h2>
+  <p>Appens kod, grafik och repliker är gjorda av en AI-agent på uppdrag av Skolappar. Inget skickas
+  till en AI när appen används: ingen textgenerering, ingen röstsyntes och ingen data lämnar enheten.</p>
+
+  <h2>Källor</h2>
+  <ul>
+    <li>Opie, I. &amp; Opie, P., <i>Children's Games in Street and Playground</i>, 1969.</li>
+    <li>Tierney, A. &amp; Kraus, N., «The ability to tap to a beat relates to cognitive, linguistic
+        and perceptual skills», <i>Brain and Language</i>, 2013.</li>
+    <li>Northwestern University, Auditory Neuroscience Laboratory, om ekoklappning och rytm i
+        språkförberedande arbete.</li>
+    <li>Svenska Wikipedia, «Klapplek» och «Klappa Ampe».</li>
+    <li>Skolverket, Lgr22, kursplanerna i musik och svenska.</li>
+  </ul>
+
+  <a class="tillbaka" href="index.html">← Tillbaka till spelet</a>
+</main>
+</body>
+</html>
